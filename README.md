@@ -319,5 +319,5 @@ MIT License
 
 **Andualem Getachew**
 
-[![GitHub](https://img.shields.io/badge/GitHub-andugetachew-black?logo=github)](https://github.com/andugetachew)
-[![Email](https://img.shields.io/badge/Email-andugeta41%40gmail.com-red?logo=gmail)](mailto:andugeta41@gmail.com)
+
+[![Email](https://img.shields.io/badge/Email-vikasreddym54@gmail.com-red?logo=gmail)](mailto:vikasreddym54@gmail.com)
