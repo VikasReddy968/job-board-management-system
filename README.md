@@ -317,7 +317,7 @@ MIT License
 
 ## 👨‍💻 Author
 
-**Andualem Getachew**
+**VIKAS REDDY M**
 
 
 [![Email](https://img.shields.io/badge/Email-vikasreddym54@gmail.com-red?logo=gmail)](mailto:vikasreddym54@gmail.com)
